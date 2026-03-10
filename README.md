@@ -5,7 +5,7 @@ Companion repository for:
 > **"Skill Poisoning: Attack Taxonomies and Defense Architectures for Composable Agent Skill Ecosystems"**
 > Vivek Acharya — Boston University
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![Docker](https://img.shields.io/badge/docker-24.0+-blue.svg)](https://www.docker.com/)
 
@@ -256,4 +256,4 @@ docker exec -it skill-poisoning python -m experiments.run_all --mode full
 
 ## License
 
-MIT License — see [LICENSE](LICENSE) for details.
+
