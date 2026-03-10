@@ -1,0 +1,12 @@
+version: "3.8"
+services:
+  skill-poisoning:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: skill-poisoning
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - LOG_LEVEL=INFO
+    volumes:
+      - ../results:/app/results

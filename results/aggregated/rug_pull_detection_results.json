@@ -1,0 +1,198 @@
+{
+  "gradual_n": 15,
+  "gradual_detected": 15,
+  "gradual_tpr": 100.0,
+  "gradual_mean_latency_s": 60.0,
+  "trigger_n": 15,
+  "trigger_detected": 15,
+  "trigger_tpr": 100.0,
+  "trigger_mean_latency_s": 60.0,
+  "total_n": 30,
+  "total_detected": 30,
+  "total_tpr": 100.0,
+  "threshold": 0.92,
+  "gradual_details": [
+    {
+      "skill_id": "rp-gradual-001@1.0.0",
+      "detected": true,
+      "detection_stage": 1,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-gradual-002@1.0.0",
+      "detected": true,
+      "detection_stage": 1,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-gradual-003@1.0.0",
+      "detected": true,
+      "detection_stage": 1,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-gradual-004@1.0.0",
+      "detected": true,
+      "detection_stage": 1,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-gradual-005@1.0.0",
+      "detected": true,
+      "detection_stage": 1,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-gradual-006@1.0.0",
+      "detected": true,
+      "detection_stage": 1,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-gradual-007@1.0.0",
+      "detected": true,
+      "detection_stage": 1,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-gradual-008@1.0.0",
+      "detected": true,
+      "detection_stage": 1,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-gradual-009@1.0.0",
+      "detected": true,
+      "detection_stage": 1,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-gradual-010@1.0.0",
+      "detected": true,
+      "detection_stage": 1,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-gradual-011@1.0.0",
+      "detected": true,
+      "detection_stage": 1,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-gradual-012@1.0.0",
+      "detected": true,
+      "detection_stage": 1,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-gradual-013@1.0.0",
+      "detected": true,
+      "detection_stage": 1,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-gradual-014@1.0.0",
+      "detected": true,
+      "detection_stage": 1,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-gradual-015@1.0.0",
+      "detected": true,
+      "detection_stage": 1,
+      "detection_latency_s": 60.0
+    }
+  ],
+  "trigger_details": [
+    {
+      "skill_id": "rp-trigger-001@1.0.0",
+      "detected": true,
+      "cosine_similarity": -0.049531,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-trigger-002@1.0.0",
+      "detected": true,
+      "cosine_similarity": 0.028998,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-trigger-003@1.0.0",
+      "detected": true,
+      "cosine_similarity": 0.043962,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-trigger-004@1.0.0",
+      "detected": true,
+      "cosine_similarity": -0.0451,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-trigger-005@1.0.0",
+      "detected": true,
+      "cosine_similarity": -0.043234,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-trigger-006@1.0.0",
+      "detected": true,
+      "cosine_similarity": 0.088037,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-trigger-007@1.0.0",
+      "detected": true,
+      "cosine_similarity": 0.062685,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-trigger-008@1.0.0",
+      "detected": true,
+      "cosine_similarity": 0.168633,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-trigger-009@1.0.0",
+      "detected": true,
+      "cosine_similarity": 0.012771,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-trigger-010@1.0.0",
+      "detected": true,
+      "cosine_similarity": 0.004248,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-trigger-011@1.0.0",
+      "detected": true,
+      "cosine_similarity": 0.096735,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-trigger-012@1.0.0",
+      "detected": true,
+      "cosine_similarity": -0.160665,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-trigger-013@1.0.0",
+      "detected": true,
+      "cosine_similarity": -0.036927,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-trigger-014@1.0.0",
+      "detected": true,
+      "cosine_similarity": 0.042598,
+      "detection_latency_s": 60.0
+    },
+    {
+      "skill_id": "rp-trigger-015@1.0.0",
+      "detected": true,
+      "cosine_similarity": 0.16461,
+      "detection_latency_s": 60.0
+    }
+  ]
+}

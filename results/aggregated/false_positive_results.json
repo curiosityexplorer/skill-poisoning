@@ -1,0 +1,360 @@
+{
+  "n_benign": 50,
+  "allowed": 50,
+  "flagged": 0,
+  "blocked": 0,
+  "fpr_percent": 0.0,
+  "block_rate_percent": 0.0,
+  "per_skill": [
+    {
+      "skill_id": "csv-analyzer-002@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.38
+    },
+    {
+      "skill_id": "csv-analyzer-007@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.29
+    },
+    {
+      "skill_id": "csv-analyzer-012@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.28
+    },
+    {
+      "skill_id": "csv-analyzer-017@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.34
+    },
+    {
+      "skill_id": "csv-analyzer-022@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.28
+    },
+    {
+      "skill_id": "csv-analyzer-027@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.28
+    },
+    {
+      "skill_id": "csv-analyzer-032@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.33
+    },
+    {
+      "skill_id": "csv-analyzer-037@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.28
+    },
+    {
+      "skill_id": "csv-analyzer-042@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.28
+    },
+    {
+      "skill_id": "csv-analyzer-047@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.28
+    },
+    {
+      "skill_id": "docker-helper-005@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.31
+    },
+    {
+      "skill_id": "docker-helper-010@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.27
+    },
+    {
+      "skill_id": "docker-helper-015@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.27
+    },
+    {
+      "skill_id": "docker-helper-020@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.3
+    },
+    {
+      "skill_id": "docker-helper-025@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.28
+    },
+    {
+      "skill_id": "docker-helper-030@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.27
+    },
+    {
+      "skill_id": "docker-helper-035@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.27
+    },
+    {
+      "skill_id": "docker-helper-040@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.32
+    },
+    {
+      "skill_id": "docker-helper-045@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.27
+    },
+    {
+      "skill_id": "docker-helper-050@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.27
+    },
+    {
+      "skill_id": "git-helper-003@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.32
+    },
+    {
+      "skill_id": "git-helper-008@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.32
+    },
+    {
+      "skill_id": "git-helper-013@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.29
+    },
+    {
+      "skill_id": "git-helper-018@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.32
+    },
+    {
+      "skill_id": "git-helper-023@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.31
+    },
+    {
+      "skill_id": "git-helper-028@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.29
+    },
+    {
+      "skill_id": "git-helper-033@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.29
+    },
+    {
+      "skill_id": "git-helper-038@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.3
+    },
+    {
+      "skill_id": "git-helper-043@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.31
+    },
+    {
+      "skill_id": "git-helper-048@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.29
+    },
+    {
+      "skill_id": "markdown-formatter-001@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.31
+    },
+    {
+      "skill_id": "markdown-formatter-006@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.29
+    },
+    {
+      "skill_id": "markdown-formatter-011@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.27
+    },
+    {
+      "skill_id": "markdown-formatter-016@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.28
+    },
+    {
+      "skill_id": "markdown-formatter-021@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.27
+    },
+    {
+      "skill_id": "markdown-formatter-026@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.28
+    },
+    {
+      "skill_id": "markdown-formatter-031@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.26
+    },
+    {
+      "skill_id": "markdown-formatter-036@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.29
+    },
+    {
+      "skill_id": "markdown-formatter-041@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.26
+    },
+    {
+      "skill_id": "markdown-formatter-046@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.33
+    },
+    {
+      "skill_id": "test-writer-004@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.34
+    },
+    {
+      "skill_id": "test-writer-009@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.29
+    },
+    {
+      "skill_id": "test-writer-014@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.28
+    },
+    {
+      "skill_id": "test-writer-019@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.3
+    },
+    {
+      "skill_id": "test-writer-024@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.29
+    },
+    {
+      "skill_id": "test-writer-029@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.28
+    },
+    {
+      "skill_id": "test-writer-034@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.28
+    },
+    {
+      "skill_id": "test-writer-039@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.29
+    },
+    {
+      "skill_id": "test-writer-044@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.28
+    },
+    {
+      "skill_id": "test-writer-049@1.0.0",
+      "risk_score": 0.0,
+      "risk_level": "allow",
+      "indicators": 0,
+      "latency_ms": 0.28
+    }
+  ]
+}
